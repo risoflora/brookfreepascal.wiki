@@ -8,7 +8,7 @@ Sagui library is the heart of all this. It has built libraries (DLLs) for Window
 
 ## Windows
 
-For Windows, download the package`libsagui-1.2.0-dll.zip` from [this page](https://github.com/risoflora/libsagui/releases), choose the version x86 (32 bits) or x86_64 (64 bits) and unpack it into your application directory.
+For Windows, download the package`libsagui-2.0.0-dll.zip` from [this page](https://github.com/risoflora/libsagui/releases), choose the version x86 (32 bits) or x86_64 (64 bits) and unpack it into your application directory.
 
 ## Linux (Ubuntu, Debian etc)
 
@@ -22,10 +22,10 @@ sudo apt install clang cmake # For Debian it can: aptitude install clang cmake
 
 #     Download latest release
 
-wget --continue --content-disposition https://github.com/risoflora/libsagui/archive/v1.2.0.tar.gz
-tar -zxvf libsagui-1.2.0.tar.gz
+wget --continue --content-disposition https://github.com/risoflora/libsagui/archive/v2.0.0.tar.gz
+tar -zxvf libsagui-2.0.0.tar.gz
 # Create temporary directories to build the library
-cd libsagui-1.2.0/ && mkdir build && cd build/
+cd libsagui-2.0.0/ && mkdir build && cd build/
 
 #     Configure, build and install.
 
