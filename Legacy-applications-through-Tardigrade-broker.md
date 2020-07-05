@@ -19,6 +19,8 @@ For Ubuntu/Debian download and install
 
 sudo apt update  # For Debian usually: aptitude update
 sudo apt install clang cmake # For Debian it can: aptitude install clang cmake
+# sometimes needs to install make
+sudo apt-get install make
 
 #     Download latest release
 
