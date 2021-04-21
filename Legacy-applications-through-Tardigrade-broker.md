@@ -24,10 +24,10 @@ sudo apt-get install make
 
 #     Download latest release
 
-wget --continue --content-disposition https://github.com/risoflora/libsagui/archive/v3.1.0.tar.gz
-tar -zxvf libsagui-3.1.0.tar.gz
+wget --continue --content-disposition https://github.com/risoflora/libsagui/archive/v3.3.2.tar.gz
+tar -zxvf libsagui-3.3.2.tar.gz
 # Create temporary directories to build the library
-cd libsagui-3.1.0/ && mkdir build && cd build/
+cd libsagui-3.3.2/ && mkdir build && cd build/
 
 #     Configure, build and install.
 
