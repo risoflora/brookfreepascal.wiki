@@ -24,7 +24,7 @@ sudo apt-get install make
 
 #     Download latest release
 
-wget --continue --content-disposition https://github.com/risoflora/libsagui/archive/v3.5.0.tar.gz
+wget --continue --content-disposition https://github.com/risoflora/libsagui/archive/v3.5.1.tar.gz
 tar -zxvf libsagui-3.5.1.tar.gz
 # Create temporary directories to build the library
 cd libsagui-3.5.1/ && mkdir build && cd build/
