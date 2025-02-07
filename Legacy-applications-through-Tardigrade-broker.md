@@ -8,7 +8,7 @@ Sagui library is the heart of all this. It has built libraries (DLLs) for Window
 
 ## Windows
 
-For Windows, download the package`libsagui-3.5.0-dll.zip` from [this page](https://github.com/risoflora/libsagui/releases), choose the version x86 (32 bits) or x86_64 (64 bits) and unpack it into your application directory.
+For Windows, download the package`libsagui-3.5.1-dll.zip` from [this page](https://github.com/risoflora/libsagui/releases), choose the version x86 (32 bits) or x86_64 (64 bits) and unpack it into your application directory.
 
 ## Linux (Ubuntu, Debian etc)
 
@@ -25,18 +25,18 @@ sudo apt-get install make
 #     Download latest release
 
 wget --continue --content-disposition https://github.com/risoflora/libsagui/archive/v3.5.0.tar.gz
-tar -zxvf libsagui-3.5.0.tar.gz
+tar -zxvf libsagui-3.5.1.tar.gz
 # Create temporary directories to build the library
-cd libsagui-3.5.0/ && mkdir build && cd build/
+cd libsagui-3.5.1/ && mkdir build && cd build/
 
 #     Configure, build and install.
 
 # prepare the build scripts (please use the build summary to check if the build is OK for your system)
 cmake -DCMAKE_C_COMPILER=clang -DCMAKE_BUILD_TYPE=Release -DBUILD_SHARED_LIBS=ON ..
 # build / install the binary
-make && sudo make sagui install/strip  # For Debian: make && make sagui install/strip
+make && sudo make sagui install/strip 
 # update the LD cache on your system   
-sudo ldconfig                          # For Debian just ldconfig                          
+sudo ldconfig                                  
 
 ```
 
